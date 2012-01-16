@@ -1,7 +1,5 @@
-# Command Line Reporter - A ruby DSL for displaying progress and writing reports
-
-## Table of Contents
-
+## Command Line Reporter - A ruby DSL for displaying progress and writing reports
+### Table of Contents
 1. Introduction
 1. Headers and Footers
 1. Formatters
