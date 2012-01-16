@@ -1,0 +1,1 @@
+# Command Line Reporter - A better way to handle outputting progress and writing reports in ruby
