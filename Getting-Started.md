@@ -3,35 +3,21 @@ The best way to introduce anything is with an example so let's start off with a 
 ```ruby
 require 'command_line_reporter'
 
+include CommandLineReporter
+
 class Example
-  include CommandLineReporter
+  def initialize
+    self.formatter = 'progress'
+  end
 
   def run
-    x,y,z = 0,0,0
-
-    header(:title => 'Simple Report Example', :align => 'center', :timestamp => true, :rule => true)
-
-    report(:message => 'calculating sums') do
-      x = 2 + 2
-      y = 10 - x
-      z = x + y
-    end
-
-    footer(:title => 'Values', :width => 15)
-
-    table do
-      row do
-        column('x', :width => 5, :align => 'right')
-        column(x.to_s, :width => 10)
+    report do
+      sum = 0
+      10.times do
+        sum += 10
+        self.formatter.progress
       end
-      row do
-        column('y')
-        column(y.to_s)
-      end
-      row do
-        column('z')
-        column(z.to_s)
-      end
+      aligned("Sum: #{sum}")
     end
   end
 end
@@ -39,20 +25,10 @@ end
 Example.new.run
 ```
 
-Running this from the repo:
+running this very simple script produces 10 dots:
 
 ```bash
-
-[~/work/command_line_reporter]$ ruby -I lib examples/simple.rb
-                                       Simple Report Example
-                                      2012-01-15 - 10:35:51PM
-----------------------------------------------------------------------------------------------------
-
-calculating sums
-complete
-
-Values
-    x 4          
-    y 6          
-    z 10         
+[~/work/command_line_reporter]$ ruby -I lib examples/simple.rb                                                                                          ..........Sum: 100
 ```
+
+Here we are barely scratching the surface of the DSL but we can see how we can use it to produce a very simple script that reports progress back to the user.  At the end it also output the sum that it calculated to the user.  We start off by indicating which type of formatter we want to use.  The _report_ block is used to then setup what code we want to report progress on.  In this fictitious example we are just doing a sum but you get the idea if you were doing more complex work.
