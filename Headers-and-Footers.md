@@ -1,0 +1,12 @@
+Writing reports sometimes requires some formatted output delineating sections or require a report title to make it easier to read.  Command Line Reporter give you a couple of methods to make this task easier and more readable:
+
+* _header(hash)_ and _footer(hash)_
+  * _:title_ - The title text for the section.  _Default: 'Report'_
+  * _:width_ - The width in characters for the section.  _Default: 100_
+  * _:align_ - 'left'|'right'|'center' align the title text.  _Default: 'left'_
+  * _:spacing_ - Number of vertical lines to leave as spacing after|before the header|footer.
+    _Default: 1_
+  * _:timestamp_ - Include a line indicating the timestamp below|above the header|footer text.
+    Either true|false.  _Default: false_
+  * _:rule_ - true|false indicates whether to include a horizontal rule below|above the
+    header|footer.  _Default: false_
