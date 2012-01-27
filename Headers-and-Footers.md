@@ -12,3 +12,9 @@ task easier and more readable.  Here is the API:
     Either true|false.  _Default: false_
   * _:rule_ - true|false indicates whether to include a horizontal rule below|above the
     header|footer.  _Default: false_
+
+## Examples
+
+```ruby
+header(:title => 'Pinterest Report', :width => 80, :align => 'center', :rule => true)
+```
