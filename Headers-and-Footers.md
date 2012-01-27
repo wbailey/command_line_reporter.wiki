@@ -15,6 +15,3 @@ task easier and more readable.  Here is the API:
 
 ## Examples
 
-```ruby
-header(:title => 'Pinterest Report', :width => 80, :align => 'center', :rule => true)
-```
