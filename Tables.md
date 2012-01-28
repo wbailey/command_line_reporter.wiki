@@ -1,9 +1,10 @@
 
+
 ### Tables
 
 Examples are always helpful so let's look at the following:
 
-```ruby
+```
 require 'command_line_reporter'
 
 class Example
@@ -35,7 +36,7 @@ Example.new.run
 
 This produces the very simple output with 2 rows and 3 columns of data:
 
-```bash
+```
 +----------------------+--------------------------------+-----------------+
 | NAME                 |                   ADDRESS      | CITY            | 
 +----------------------+--------------------------------+-----------------+
