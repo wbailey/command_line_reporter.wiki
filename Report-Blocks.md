@@ -9,7 +9,7 @@ the allowed values of the options hash argument to the _report_ method:
 * _:type_ - Define as 'inline' if you want the message and complete strings on the same line
 * _:indent_size_ - The number of spaces to indent the current level
 
-```
+```ruby
 report(:message => 'running', :complete => 'finished', :type => 'inline', :indent_size => 8) do
   # code here
 end
