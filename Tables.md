@@ -51,7 +51,7 @@ first like in HTML.  This makes it a lot easier to write in free-form.  What if 
 iterate over and have text that is wider than the column width you have selected?  Not a problem as
 the following example demonstrates all of the combinations of the various options:
 
-```ruby
+```
 require 'command_line_reporter'
 
 class Example
