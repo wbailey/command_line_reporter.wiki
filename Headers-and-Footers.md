@@ -1,6 +1,6 @@
 Writing reports sometimes requires some formatted output delineating sections or require a report
 title to make it easier to read.  Command Line Reporter give you a couple of methods to make this
-task easier and more readable.  Here is the API:
+task trivial.  Here is the API:
 
 * _header(hash)_ and _footer(hash)_
   * _:title_ - The title text for the section.  _Default: 'Report'_
