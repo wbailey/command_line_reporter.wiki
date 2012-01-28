@@ -14,3 +14,20 @@ report(:message => 'running', :complete => 'finished', :type => 'inline', :inden
   # code here
 end
 ```
+
+### Variable Access
+
+Just like any block in ruby if the code requires access outside it then you need to initialize the
+variable prior to the block.
+
+```ruby
+counter = 0
+
+report do
+  ...
+  counter += 1
+  ...
+end
+
+aligned(counter, :align => 'right', :width => 50)
+```

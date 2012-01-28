@@ -1,6 +1,4 @@
-
-
-### Tables
+## Tables
 
 Examples are always helpful so let's look at the following:
 

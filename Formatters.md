@@ -31,7 +31,8 @@ end
 Example.new.run
 ```
 
-This simply produces 10 dots (.) in succession:
+This simply produces 10 dots (.) in succession indicating you have made ten additions to variable
+_x_:
 
 ```bash
 [~/scratch]$ ruby example.rb
@@ -156,4 +157,3 @@ formatter.complete_string('done')
 ```ruby
 formatter.indent_size(4)
 ```
-

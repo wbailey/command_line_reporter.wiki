@@ -1,4 +1,4 @@
-## Command Line Reporter - A ruby DSL for displaying progress and writing reports
+## Command Line Reporter - A ruby DSL for writing reports
 ### Table of Contents
 1. [[Getting Started]]
 1. [[Report Blocks]]
