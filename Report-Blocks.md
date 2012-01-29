@@ -1,5 +1,3 @@
-## Report Blocks
-
 The most important concept of command line reporter is the usage of report block.  This is what
 sets up the capability of having [[Formatters|formatters]] do all of their work.  The following are
 the allowed values of the options hash argument to the _report_ method:
