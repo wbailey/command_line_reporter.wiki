@@ -1,6 +1,4 @@
-## Tables
-
-Examples are always helpful so let's look at the following:
+Examples are the best instruction so consider the following:
 
 ```ruby
 require 'command_line_reporter'
