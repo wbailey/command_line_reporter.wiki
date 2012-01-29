@@ -2,7 +2,7 @@
 
 Examples are always helpful so let's look at the following:
 
-```
+```ruby
 require 'command_line_reporter'
 
 class Example
@@ -34,7 +34,7 @@ Example.new.run
 
 This produces the very simple output with 2 rows and 3 columns of data:
 
-```
+```bash
 +----------------------+--------------------------------+-----------------+
 | NAME                 |                   ADDRESS      | CITY            | 
 +----------------------+--------------------------------+-----------------+
@@ -49,7 +49,7 @@ first like in HTML.  This makes it a lot easier to write in free-form.  What if 
 iterate over and have text that is wider than the column width you have selected?  Not a problem as
 the following example demonstrates all of the combinations of the various options:
 
-```
+```ruby
 require 'command_line_reporter'
 
 class Example
@@ -75,7 +75,7 @@ This randomly produces a table with a border that has 3 rows and 3 columns.  Eac
 by 10 characters.  The alignment of the column is demonstrated and you can see where some data
 elements have padding around them.
 
-```
+```bash
 +------------+----------------------+--------------------------------+
 | xxxxxxxxxx |    xxxxxxxxxxxxxx    |   xxxxxxxxxxxxxxxxxxxxxxxxxx   | 
 |     xxxxxx |       xxxxxxxxx      |   xxxxxx                       | 
@@ -97,4 +97,3 @@ The best feature is *wrapping*.  If the text you are display in a cell is larger
 was given, it will automatically wrap it for you.  Padding and alignment are preserved.  It palso
 properly handles the case where the data in one cell causes the wrapping but other cells my not have
 the same number of lines to wrap.
-
