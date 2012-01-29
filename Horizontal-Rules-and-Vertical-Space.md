@@ -1,5 +1,3 @@
-## Horizontal Rules and Vertical Space
-
 A common task is to create a horizontal rule with a string:
 
 ```ruby
