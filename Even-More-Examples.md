@@ -1,5 +1,3 @@
-## Even More Examples
-
 The first thing you want to do is be able to run the examples.  Clone the repository:
 
 ```bash
