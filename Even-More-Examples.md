@@ -53,7 +53,7 @@ end
 Example.new.run
 ```
 
-```
+```bash
 calculating first expression
   calculating second expression
     pixelizing...10%
@@ -159,7 +159,7 @@ end
 Example.new.run
 ```
 
-```
+```bash
 ..............................................................................................................
 100%
 -
@@ -213,7 +213,7 @@ end.parse!
 Example.new.run(options)
 ```
 
-```
+```bash
 ..........
 ```
 
@@ -245,7 +245,7 @@ end
 Example.new.run
 ```
 
-```
+```bash
 ..........
 Sum: 100
 ```
@@ -325,7 +325,7 @@ end
 Example.new.run
 ```
 
-```
+```bash
       TABLE EXAMPLES - Borders, Wrapping, Alignment and Padding
 
                              Table 0
