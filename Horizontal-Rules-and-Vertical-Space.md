@@ -23,8 +23,8 @@ The above works but doesn't really tell the next developer your intentions.  Usi
 reporter the above is written:
 
 ```ruby
-horizontal_rule(:width => 60)
-vertical_spacing(4)
+horizontal_rule :width => 60, :color => 'red'
+vertical_spacing 4
 ```
 
 The above reads like english instead of requiring the developer to mentally parse the string in the
@@ -35,5 +35,7 @@ _puts_ statement.
 * _horizontal_rule(hash)_
   * _:char_ - The character used to build the rule.  _Default: '-'_
   * _:width_ - The width in characters of the rule.  _Default: 100_
+  * _:color_ - The color to use for the terminal output i.e. 'red' or 'blue' or 'green'
+  * _:bold_ - true|false to boldface the font
 * _vertical_spacing(int)_
   * Number of blank lines to output.  _Default: 1_
