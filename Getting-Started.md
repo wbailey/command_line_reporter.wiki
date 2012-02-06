@@ -1,5 +1,3 @@
-## Getting Started
-
 The best way to introduce anything is with an example so let's start off with a very simple one.
 Here is a fictitious example of a script that reports progress for ten operations to the user using
 dots to indicate progress:
