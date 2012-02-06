@@ -12,9 +12,11 @@ task trivial.  Here is the API:
     Either true|false.  _Default: false_
   * _:rule_ - true|false indicates whether to include a horizontal rule below|above the
     header|footer.  _Default: false_
+  * _:color_ - The color to use for the terminal output i.e. 'red' or 'blue' or 'green'
+  * _:bold_ - true|false to boldface the font
 
 ## Examples
 
 ```bash
-header(:title => 'Pinterest Report', :width => 80, :align => 'center', :rule => true)
+header(:title => 'Pinterest Report', :width => 80, :align => 'center', :rule => true: color => 'green', :bold => true)
 ```
