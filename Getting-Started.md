@@ -19,8 +19,10 @@ class Example
       sum = 0
       10.times do
         sum += 10
-        self.formatter.progress
+        progress
       end
+      vertical_spacing 2
+      horizontal_rule 15
       aligned("Sum: #{sum}")
     end
   end
@@ -33,7 +35,10 @@ running this very simple script produces 10 dots:
 
 ```bash
 [~/work/command_line_reporter]$ ruby -I lib examples/simple.rb
-..........Sum: 100
+..........
+
+---------------
+Sum: 100
 ```
 
 Here we are barely scratching the surface of the DSL but we can see how we can use it to produce a
