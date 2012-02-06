@@ -22,7 +22,7 @@ class Example
     report do
       10.times do
         x += 1
-        formatter.progress
+        progress
       end
     end
   end
@@ -47,6 +47,14 @@ get crafty with displaying percent complete in place.
 
 #### Instance Methods
 
+* _format(hash)_ - Hash that allows definition of the following properties:
+  * :indicator - The string to use to indicate progress
+  * :color - The color to use for the terminal output i.e. 'red' or 'blue' or 'green'
+  * :bold - true|false to boldface the font
+
+This method will rarely be called in your code directly because it is the interface the formatter
+adheres to in the report block.
+
 * _indicator(string)_ - This overrides the default value of the dot (.) being used for all calls to
    the report method.
 
@@ -62,6 +70,17 @@ formatter.progress
 formatter.progress("^H^H^H10%")
 ```
 
+* _color=(string)_ - String that represents the color to output the text in
+
+```ruby
+formatter.color = 'red'
+```
+
+* _bold=(boolean)_ - true|false indicates whether to use boldface font
+
+```ruby
+formatter.bold = true
+```
 ### Nested Formatter
 
 The nested formatter concept is inspired by the documentation formatter in RSpec.  The idea is to be
@@ -137,6 +156,18 @@ complete
 
 #### Instance Methods
 
+* _format(hash)_ - Hash that allows definition of the following properties:
+  * :message - The string to display at the start of the nested block output
+  * :type - Use 'inline' to indicate the nesting is to occur on the same line
+  * :complete - The string to display when the nested report block is finished
+  * :indent_size - The number of spaces to use for indenting the block.  Two (2) characters is the
+    default
+  * :color - The color to use for the terminal output i.e. 'red' or 'blue' or 'green'
+  * :bold - true|false to boldface the font
+
+This method will rarely be called in your code directly because it is the interface the formatter
+adheres to in the report block.
+
 * _message_string(string)_ - This defines the string that is displayed as the first part of the
   message to the user. The default value is "_working_".
 
@@ -156,4 +187,16 @@ formatter.complete_string('done')
 
 ```ruby
 formatter.indent_size(4)
+```
+
+* _color=(string)_ - String that represents the color to output the text in
+
+```ruby
+formatter.color = 'red'
+```
+
+* _bold=(boolean)_ - true|false indicates whether to use boldface font
+
+```ruby
+formatter.bold = true
 ```
