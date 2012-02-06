@@ -95,3 +95,87 @@ The best feature is *wrapping*.  If the text you are display in a cell is larger
 was given, it will automatically wrap it for you.  Padding and alignment are preserved.  It palso
 properly handles the case where the data in one cell causes the wrapping but other cells my not have
 the same number of lines to wrap.
+
+### Header Rows
+
+With the release of version 3.0 of Command Line Reporter you can designate a row as a header row.
+This has the effect of boldfacing the content of the row for emphasis in the report.  To specify a
+header row just simply set the option:
+
+```ruby
+row :header => true do
+  ...
+end
+```
+
+Of importance to note is that color and boldface properties will _not_ be inherited by the other
+rows in the table.
+
+### Colors
+
+Another great feature of tables is the ability to define colors and boldface for just about every
+property in the table.  Entire rows can be set to use a color or boldface.  Column values can also
+be set and in the case of colors overriding the value that is defined by the row.
+
+The following will set the color for all columns in the row:
+
+```ruby
+row :color => 'red' do
+  column 'first'
+  column 'second'
+  column 'third'
+end
+```
+
+Looking at just the color attributes gives:
+
+```bash
++-----+-----+-----+
+|  1  |  2  |  3  |
++-----+-----+-----+
+| red | red | red |
++-----+-----+-----+
+```
+
+If we want the third column to be a different color then we can override it like so:
+
+```ruby
+row :color => 'red' do
+  column 'first'
+  column 'second'
+  column 'third', :color => 'blue'
+end
+```
+
+giving the following color attribute value
+
+```bash
++-----+-----+------+
+|  1  |  2  |   3  |
++-----+-----+------+
+| red | red | blue |
++-----+-----+------+
+```
+
+This behavior is also true if no color for the row is specified but is for the column:
+
+```ruby
+row do
+  column 'first'
+  column 'second'
+  column 'third', :color => 'blue'
+end
+```
+
+giving the following color attribute value
+
+```bash
++-----+-----+------+
+|  1  |  2  |   3  |
++-----+-----+------+
+| def | def | blue |
++-----+-----+------+
+```
+
+where _def_ indicates the default color for the terminal text.
+
