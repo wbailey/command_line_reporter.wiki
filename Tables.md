@@ -14,7 +14,7 @@ class Example
        column('CITY', :width => 15)
      end
      row do
-       column('Ceaser')
+       column('Caesar')
        column('1 Appian Way')
        column('Rome')
      end
@@ -36,7 +36,7 @@ This produces the very simple output with 2 rows and 3 columns of data:
 +----------------------+--------------------------------+-----------------+
 | NAME                 |                   ADDRESS      | CITY            | 
 +----------------------+--------------------------------+-----------------+
-| Ceaser               |              1 Appian Way      | Rome            | 
+| Caesar               |              1 Appian Way      | Rome            | 
 +----------------------+--------------------------------+-----------------+
 | Richard Feynman      |             1 Golden Gate      | Quantum Field   | 
 +----------------------+--------------------------------+-----------------+
