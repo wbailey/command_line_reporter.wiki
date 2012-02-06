@@ -230,4 +230,4 @@ This time we have the following characteristics of the table:
 
 * The first row will be colored red in boldface font
 * The second row will be displayed in the terminals default font
-* The rest of the attributes ie width and align will be the same
+* The rest of the attributes i.e. _width_, _align_ and _padding_ will be the same

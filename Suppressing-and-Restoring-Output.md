@@ -37,7 +37,3 @@ restore_output
 ```
 
 using the above the logic or the number of statements creating output are irrelevant.
-
-### Open Question
-
-Perhaps the better way to do this is make this an option of the report block?
