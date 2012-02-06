@@ -62,11 +62,6 @@ y: 10
 ..........
 ```
 
-### examples/quiet.rb -q
-
-```
-```
-
 ### examples/simple.rb
 
 ```
