@@ -1,4 +1,4 @@
-Developers often need to support the concept of a quiet flag in their script.  This commonly leads
+Developers often need to support the concept of a _quiet_ flag in their script.  This commonly leads
 to code that gets cumbersome really fast:
 
 ```ruby

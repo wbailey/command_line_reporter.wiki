@@ -6,6 +6,8 @@ the allowed values of the options hash argument to the _report_ method:
 * _:complete_ - The string that completes the message to the user
 * _:type_ - Define as 'inline' if you want the message and complete strings on the same line
 * _:indent_size_ - The number of spaces to indent the current level
+* _:color_ - The color to use for the terminal output i.e. 'red' or 'blue' or 'green'
+* _:bold_ - true|false to boldface the font
 
 ```ruby
 report(:message => 'running', :complete => 'finished', :type => 'inline', :indent_size => 8) do
@@ -28,4 +30,15 @@ report do
 end
 
 aligned(counter, :align => 'right', :width => 50)
+```
+
+### Colors
+
+With the release of version 3.0 it is not possible to specify both the color of the font and the
+boldface as shown below:
+
+```ruby
+report :color => 'red', :bold => true do
+   ...
+end
 ```
