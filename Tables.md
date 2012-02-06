@@ -179,3 +179,55 @@ giving the following color attribute value
 
 where _def_ indicates the default color for the terminal text.
 
+### Attribute Inheritance
+
+One interesting property of the table is inheritance from the first row for all of the properties
+except *bold*.  This allows for shorter row definitions so that all of the attributes do not have to
+be type repeatedly.  In the following example all of attributes are inherited from the first row:
+
+```ruby
+table do
+  row :color => 'red' do
+    column 'first', :width => 30
+    column 'second', :width => 20, :align => 'center'
+    column 'third'
+  end
+  row do
+    column 'first'
+    column 'second'
+    column 'third'
+  end
+end
+```
+
+Visually you can see the shorthand notation that can be implored just like when defining and HTML
+table.  What can we glean from this code for both rows?
+
+* The width of the first column will be 30 characters
+* The width of the second column will be 20 characters and the text center aligned
+* The text will be displayed in red colored font
+
+The one case where the above is not true is for _header_ rows.  They are unique in that the *color*
+and *bold* attributes do *NOT* inherit in the other rows in the table.  Consider the previous
+example with a header row:
+
+```ruby
+table do
+  row :header => true, :color => 'red' do
+    column 'first', :width => 30
+    column 'second', :width => 20, :align => 'center'
+    column 'third'
+  end
+  row do
+    column 'first'
+    column 'second'
+    column 'third'
+  end
+end
+```
+
+This time we have the following characteristics of the table:
+
+* The first row will be colored red in boldface font
+* The second row will be displayed in the terminals default font
+* The rest of the attributes ie width and align will be the same
