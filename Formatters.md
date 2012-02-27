@@ -119,35 +119,7 @@ Example.new.run
 
 This produces the more complex output:
 
-```
-[~/scratch]$ ruby example.rb
-calculating first expression
-  calculating second expression
-    pixelizing...10%
-    pixelizing...20%
-    pixelizing...30%
-    pixelizing...40%
-    pixelizing...50%
-    pixelizing...60%
-    pixelizing...70%
-    pixelizing...80%
-    pixelizing...90%
-    pixelizing...100%
-  complete
-  calculating second expression
-    pixelizing...10%
-    pixelizing...20%
-    pixelizing...30%
-    pixelizing...40%
-    pixelizing...50%
-    pixelizing...60%
-    pixelizing...70%
-    pixelizing...80%
-    pixelizing...90%
-    pixelizing...100%
-  complete
-complete
-```
+![Screenshot](http://i.imgur.com/qflrh.png)
 
 #### Instance Methods
 
