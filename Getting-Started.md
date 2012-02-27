@@ -31,13 +31,7 @@ Example.new.run
 
 running this very simple script produces 10 dots:
 
-```bash
-[~/work/command_line_reporter]$ ruby -I lib examples/simple.rb
-..........
-
----------------
-Sum: 100
-```
+![Screenshot](http://i.imgur.com/teofi.png)
 
 Here we are barely scratching the surface of the DSL but we can see how we can use it to produce a
 very simple script that reports progress back to the user.  At the end it also output the sum that
