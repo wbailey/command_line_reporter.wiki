@@ -165,7 +165,7 @@ except *bold*.  This allows for shorter row definitions so that all of the attri
 be type repeatedly.  In the following example all of attributes are inherited from the first row:
 
 ```ruby
-table(:border => true) do
+table :border => true do
   row :color => 'red' do
     column 'first', :width => 30
     column 'second', :width => 20, :align => 'center'
@@ -193,7 +193,7 @@ and *bold* attributes do *NOT* inherit in the other rows in the table.  Consider
 example with a header row:
 
 ```ruby
-table do
+table :border => true do
   row :header => true, :color => 'red' do
     column 'first', :width => 30
     column 'second', :width => 20, :align => 'center'
@@ -207,7 +207,7 @@ table do
 end
 ```
 
-![Screenshot](http://i.imgur.com/aBx0f.png)
+![Screenshot](http://i.imgur.com/4Dnqb.png)
 
 This time we have the following characteristics of the table:
 
