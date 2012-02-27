@@ -65,20 +65,7 @@ This randomly produces a table with a border that has 3 rows and 3 columns.  Eac
 by 10 characters.  The alignment of the column is demonstrated and you can see where some data
 elements have padding around them.
 
-```bash
-+------------+----------------------+--------------------------------+
-| xxxxxxxxxx |    xxxxxxxxxxxxxx    |   xxxxxxxxxxxxxxxxxxxxxxxxxx   | 
-|     xxxxxx |       xxxxxxxxx      |   xxxxxx                       | 
-+------------+----------------------+--------------------------------+
-| xxxxxxxxxx |    xxxxxxxxxxxxxx    |   xxxxxxxxxxxxxxxxxxxxxxxxxx   | 
-| xxxxxxxxxx |    xxxxxxxxxxxxxx    |        xxxxxxxxxxxxxxxxx       | 
-| xxxxxxxxxx |    xxxxxxxxxxxxxx    |                                | 
-| xxxxxxx    |    xxxx              |                                | 
-+------------+----------------------+--------------------------------+
-| xxxxxxxxxx |         xxxx         |            xxxxxxxxxxxxxxxxxxx | 
-| xxxxxx     |                      |                                | 
-+------------+----------------------+--------------------------------+
-```
+![Screenshot](http://i.imgur.com/uRTj6.png)
 
 This is all generated randomly to illustrate the features but you get the idea of how to use
 alignment, width and padding.
