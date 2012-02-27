@@ -7,4 +7,5 @@
 1. [[Horizontal Rules and Vertical Space]]
 1. [[Tables]]
 1. [[Suppressing and Restoring Output]]
+1. [[Capturing Output]]
 1. [[Even More Examples]]
