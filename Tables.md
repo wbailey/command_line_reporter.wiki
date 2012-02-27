@@ -165,7 +165,7 @@ except *bold*.  This allows for shorter row definitions so that all of the attri
 be type repeatedly.  In the following example all of attributes are inherited from the first row:
 
 ```ruby
-table do
+table(:border => true) do
   row :color => 'red' do
     column 'first', :width => 30
     column 'second', :width => 20, :align => 'center'
@@ -178,6 +178,8 @@ table do
   end
 end
 ```
+
+![Screenshot](http://i.imgur.com/NdtQN.png)
 
 Visually you can see the shorthand notation that can be implored just like when defining an HTML
 table.  What can we glean from this code for both rows?
@@ -204,6 +206,8 @@ table do
   end
 end
 ```
+
+![Screenshot](http://i.imgur.com/aBx0f.png)
 
 This time we have the following characteristics of the table:
 
