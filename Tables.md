@@ -32,15 +32,7 @@ Example.new.run
 
 This produces the very simple output with 2 rows and 3 columns of data:
 
-```bash
-+----------------------+--------------------------------+-----------------+
-| NAME                 |                   ADDRESS      | CITY            | 
-+----------------------+--------------------------------+-----------------+
-| Caesar               |              1 Appian Way      | Rome            | 
-+----------------------+--------------------------------+-----------------+
-| Richard Feynman      |             1 Golden Gate      | Quantum Field   | 
-+----------------------+--------------------------------+-----------------+
-```
+![Table 1](http://i.imgur.com/5izCf.png)
 
 Notice how the properties of the columns for the second and third rows have been inherited from the
 first like in HTML.  This makes it a lot easier to write in free-form.  What if you have data to
@@ -200,7 +192,7 @@ table do
 end
 ```
 
-Visually you can see the shorthand notation that can be implored just like when defining and HTML
+Visually you can see the shorthand notation that can be implored just like when defining an HTML
 table.  What can we glean from this code for both rows?
 
 * The width of the first column will be 30 characters
