@@ -5,9 +5,9 @@ dots to indicate progress:
 ```ruby
 require 'command_line_reporter'
 
-include CommandLineReporter
-
 class Example
+  include CommandLineReporter
+
   def initialize
     self.formatter = 'progress'
   end
