@@ -34,7 +34,7 @@ aligned(counter, :align => 'right', :width => 50)
 
 ### Colors
 
-With the release of version 3.0 it is not possible to specify both the color of the font and the
+With the release of version 3.0 it is now possible to specify both the color of the font and the
 boldface as shown below:
 
 ```ruby

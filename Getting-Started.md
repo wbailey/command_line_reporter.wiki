@@ -5,9 +5,9 @@ dots to indicate progress:
 ```ruby
 require 'command_line_reporter'
 
-include CommandLineReporter
-
 class Example
+  include CommandLineReporter
+
   def initialize
     self.formatter = 'progress'
   end
@@ -19,8 +19,7 @@ class Example
         sum += 10
         progress
       end
-      vertical_spacing 2
-      horizontal_rule 15
+      vertical_spacing
       aligned("Sum: #{sum}")
     end
   end
