@@ -71,7 +71,7 @@ This is all generated randomly to illustrate the features but you get the idea o
 alignment, width and padding.
 
 The best feature is *wrapping*.  If the text you are display in a cell is larger than the width it
-was given, it will automatically wrap it for you.  Padding and alignment are preserved.  It palso
+was given, it will automatically wrap it for you.  Padding and alignment are preserved.  It also
 properly handles the case where the data in one cell causes the wrapping but other cells my not have
 the same number of lines to wrap.
 
