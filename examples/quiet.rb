@@ -26,11 +26,10 @@ class Example
   end
 end
 
-
-options = OpenStruct.new({:quiet => false})
+options = OpenStruct.new(quiet: false)
 
 OptionParser.new do |opts|
-  opts.banner = "Usage: ruby -I lib example/quiet.rb [-q|--quiet]"
+  opts.banner = 'Usage: ruby -I lib example/quiet.rb [-q|--quiet]'
 
   opts.on('-q', '--quiet', 'do not print any output') do
     options.quiet = true

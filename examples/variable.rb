@@ -8,7 +8,7 @@ class Example
   end
 
   def run
-    suppress_output 
+    suppress_output
 
     report do
       sum = 0

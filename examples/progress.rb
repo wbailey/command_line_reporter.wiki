@@ -3,14 +3,14 @@ require 'command_line_reporter'
 class Example
   include CommandLineReporter
 
-  NYAN_CHARS = "****[;::;<](^-^)"
+  NYAN_CHARS = '****[;::;<](^-^)'
 
   def initialize
     self.formatter = 'progress'
   end
 
   def run
-    x,y = 0,0
+    x, y = 0, 0
 
     report do
       10.times do
@@ -26,12 +26,11 @@ class Example
       end
     end
 
-
     report do
       10.times do
         y += 1
         sleep 0.1
-        progress("#{y*10}%")
+        progress("#{y * 10}%")
       end
     end
 
@@ -46,7 +45,7 @@ class Example
       end
     end
 
-    report(:color => 'red') do
+    report(color: 'red') do
       100.times do
         progress(erase_chars + NYAN_CHARS)
         sleep 0.1

@@ -9,19 +9,19 @@ class Example
   end
 
   def run
-    x,y,z = 0,0,0
+    x, y, z = 0, 0, 0
 
-    report(:message => 'calculating first expression') do
+    report(message: 'calculating first expression') do
       x = 2 + 2
       sleep 1
 
       2.times do
-        report(:message => 'calculating second expression') do
+        report(message: 'calculating second expression') do
           y = 10 - x
           sleep 1
 
           10.times do |i|
-            report(:message => 'pixelizing', :type => 'inline', :complete => "#{i*10+10}%") do
+            report(message: 'pixelizing', type: 'inline', complete: "#{i * 10 + 10}%") do
               z = x + y
               sleep 1
             end
@@ -30,8 +30,8 @@ class Example
       end
     end
 
-    horizontal_rule(:width => 20)
-    %w(x y z).each {|v| aligned "#{v}: #{eval v}"}
+    horizontal_rule(width: 20)
+    %w[x y z].each { |v| aligned "#{v}: #{eval v}" }
   end
 end
 

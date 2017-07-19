@@ -6,13 +6,13 @@ class Example
   def run
     suppress_output
 
-    table :border => true do
-      row :color => 'red' do
-        column 'MY NAME IS REALLY LONG AND WILL WRAP AND HOPE', :width => 20, :align => 'center', :color => 'blue'
-        column 'ADDRESS', :width => 30, :padding => 5
-        column 'CITY', :width => 15
+    table border: true do
+      row color: 'red' do
+        column 'MY NAME IS REALLY LONG AND WILL WRAP AND HOPE', width: 20, align: 'center', color: 'blue'
+        column 'ADDRESS', width: 30, padding: 5
+        column 'CITY', width: 15
       end
-      row :color => 'green', :bold => true do
+      row color: 'green', bold: true do
         column 'caeser'
         column '1 Appian Way'
         column 'Rome'
@@ -24,7 +24,7 @@ class Example
       end
     end
 
-    return capture_output
+    capture_output
   end
 end
 
