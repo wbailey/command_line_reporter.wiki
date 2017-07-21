@@ -7,11 +7,11 @@ class Example
   include CommandLineReporter
 
   def run
-    table(:border => true) do
+    table(border: true) do
      row do
-       column('NAME', :width => 20)
-       column('ADDRESS', :width => 30, :align => 'right', :padding => 5)
-       column('CITY', :width => 15)
+       column('NAME', width: 20)
+       column('ADDRESS', width: 30, align: 'right', padding: 5)
+       column('CITY', width: 15)
      end
      row do
        column('Caesar')
@@ -46,13 +46,13 @@ class Example
   include CommandLineReporter
 
   def run
-    table(:border => true) do
+    table(border: true) do
       3.times do
         row do
           i = 0
           3.times do
             i += 10
-            column('x' * (0 + rand(50)), :align => %w[left right center][rand(3)], :width => i, :padding => rand(5))
+            column('x' * (0 + rand(50)), align: %w[left right center][rand(3)], width: i, padding: rand(5))
           end
         end
       end
@@ -82,7 +82,7 @@ This has the effect of boldfacing the content of the row for emphasis in the rep
 header row just simply set the option:
 
 ```ruby
-row :header => true do
+row header: true do
   ...
 end
 ```
@@ -99,7 +99,7 @@ be set and in the case of colors overriding the value that is defined by the row
 The following will set the color for all columns in the row:
 
 ```ruby
-row :color => 'red' do
+row color: 'red' do
   column 'first'
   column 'second'
   column 'third'
@@ -119,10 +119,10 @@ Looking at just the color attributes gives:
 If we want the third column to be a different color then we can override it like so:
 
 ```ruby
-row :color => 'red' do
+row color: 'red' do
   column 'first'
   column 'second'
-  column 'third', :color => 'blue'
+  column 'third', color: 'blue'
 end
 ```
 
@@ -142,7 +142,7 @@ This behavior is also true if no color for the row is specified but is for the c
 row do
   column 'first'
   column 'second'
-  column 'third', :color => 'blue'
+  column 'third', color: 'blue'
 end
 ```
 
@@ -165,10 +165,10 @@ except *bold*.  This allows for shorter row definitions so that all of the attri
 be type repeatedly.  In the following example all of attributes are inherited from the first row:
 
 ```ruby
-table :border => true do
-  row :color => 'red' do
-    column 'first', :width => 30
-    column 'second', :width => 20, :align => 'center'
+table border: true do
+  row color: 'red' do
+    column 'first', width: 30
+    column 'second', width: 20, align: 'center'
     column 'third'
   end
   row do
@@ -193,10 +193,10 @@ and *bold* attributes do *NOT* inherit in the other rows in the table.  Consider
 example with a header row:
 
 ```ruby
-table :border => true do
-  row :header => true, :color => 'red' do
-    column 'first', :width => 30
-    column 'second', :width => 20, :align => 'center'
+table border: true do
+  row header: true, color: 'red' do
+    column 'first', width: 30
+    column 'second', width: 20, align: 'center'
     column 'third'
   end
   row do

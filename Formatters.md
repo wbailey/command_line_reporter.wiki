@@ -97,13 +97,13 @@ class Example
   def run
     x,y,z = 0,0,0
 
-    report(:message => 'calculating first expression') do
+    report(message: 'calculating first expression') do
       x = 2 + 2
       2.times do
-        report(:message => 'calculating second expression') do
+        report(message: 'calculating second expression') do
           y = 10 - x
           10.times do |i|
-            report(:message => 'pixelizing', :type => 'inline', :complete => "#{i*10+10}%") do
+            report(message: 'pixelizing', type: 'inline', complete: "#{i*10+10}%") do
               z = x + y
             end
           end

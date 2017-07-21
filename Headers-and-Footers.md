@@ -18,7 +18,7 @@ task trivial.  Here is the API:
 ## Examples
 
 ```bash
-header :title => 'Pinterest Report', :width => 80, :align => 'center', :rule => true, :color => 'green', :bold => true, :timestamp => true
+header title: 'Pinterest Report', width: 80, align: 'center', rule: true, color: 'green', bold: true, timestamp: true
 ```
 
 ![Screenshot](http://i.imgur.com/XWvRq.png)

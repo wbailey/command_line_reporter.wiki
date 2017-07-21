@@ -10,7 +10,7 @@ the allowed values of the options hash argument to the _report_ method:
 * _:bold_ - true|false to boldface the font
 
 ```ruby
-report(:message => 'running', :complete => 'finished', :type => 'inline', :indent_size => 8) do
+report(message: 'running', complete: 'finished', type: 'inline', indent_size: 8) do
   # code here
 end
 ```
@@ -29,7 +29,7 @@ report do
   ...
 end
 
-aligned(counter, :align => 'right', :width => 50)
+aligned(counter, align: 'right', width: 50)
 ```
 
 ### Colors
@@ -38,7 +38,7 @@ With the release of version 3.0 it is now possible to specify both the color of 
 boldface as shown below:
 
 ```ruby
-report :color => 'red', :bold => true do
+report color: 'red', bold: true do
    ...
 end
 ```

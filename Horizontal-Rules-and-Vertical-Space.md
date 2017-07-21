@@ -23,7 +23,7 @@ The above works but doesn't really tell the next developer your intentions.  Usi
 reporter the above is written:
 
 ```ruby
-horizontal_rule :width => 60, :color => 'red'
+horizontal_rule width: 60, color: 'red'
 vertical_spacing 4
 ```
 

@@ -24,17 +24,17 @@ class Example
   def run
     x,y,z = 0,0,0
 
-    report(:message => 'calculating first expression') do
+    report(message: 'calculating first expression') do
       x = 2 + 2
       sleep 1
 
       2.times do
-        report(:message => 'calculating second expression') do
+        report(message: 'calculating second expression') do
           y = 10 - x
           sleep 1
 
           10.times do |i|
-            report(:message => 'pixelizing', :type => 'inline', :complete => "#{i*10+10}%") do
+            report(message: 'pixelizing', type: 'inline', complete: "#{i*10+10}%") do
               z = x + y
               sleep 1
             end
@@ -43,7 +43,7 @@ class Example
       end
     end
 
-    horizontal_rule(:width => 20)
+    horizontal_rule(width: 20)
     %w(x y z).each {|v| aligned "#{v}: #{eval v}"}
   end
 end
@@ -138,7 +138,7 @@ class Example
       end
     end
 
-    report(:color => 'red') do
+    report(color: 'red') do
       100.times do
         progress(erase_chars + NYAN_CHARS)
         sleep 0.1
@@ -198,7 +198,7 @@ class Example
 end
 
 
-options = OpenStruct.new({:quiet => false})
+options = OpenStruct.new({quiet: false})
 
 OptionParser.new do |opts|
   opts.banner = "Usage: ruby -I lib example/quiet.rb [-q|--quiet]"
@@ -257,18 +257,18 @@ class Example
   include CommandLineReporter
 
   def run
-    header(:title => 'TABLE EXAMPLES - Borders, Wrapping, Alignment and Padding', :align => 'center', :width => 70)
+    header(title: 'TABLE EXAMPLES - Borders, Wrapping, Alignment and Padding', align: 'center', width: 70)
 
     2.times do |j|
-      header :title => "Table #{j}", :align => 'center', :width => 65
+      header title: "Table #{j}", align: 'center', width: 65
 
-      table :border => j % 2 == 0  do
+      table border: j % 2 == 0  do
         3.times do
           row do
             i = 0
             3.times do
               i += 10
-              column 'x' * (0 + rand(50)), :align => %w[left right center][rand(3)], :width => i, :padding => rand(5) 
+              column 'x' * (0 + rand(50)), align: %w[left right center][rand(3)], width: i, padding: rand(5) 
             end
           end
         end
@@ -277,15 +277,15 @@ class Example
       vertical_spacing 2
     end
 
-    header :title => 'An example of a table with a header row.  The color and border properties are not inherited'
+    header title: 'An example of a table with a header row.  The color and border properties are not inherited'
 
-    table :border => true do
-      row :header => true, :color => 'red'  do
-        column 'MY NAME IS REALLY LONG AND WILL WRAP AND HOPE', :width => 20, :align => 'center', :color => 'blue'
-        column 'ADDRESS', :width => 30, :padding => 5
-        column 'CITY', :width => 15
+    table border: true do
+      row header: true, color: 'red'  do
+        column 'MY NAME IS REALLY LONG AND WILL WRAP AND HOPE', width: 20, align: 'center', color: 'blue'
+        column 'ADDRESS', width: 30, padding: 5
+        column 'CITY', width: 15
       end
-      row :color => 'green', :bold => true do
+      row color: 'green', bold: true do
         column 'Ceaser'
         column '1 Appian Way'
         column 'Rome'
@@ -298,15 +298,15 @@ class Example
     end
 
     vertical_spacing 2
-    header :title => 'The same table with the properties inherited from the first row'
+    header title: 'The same table with the properties inherited from the first row'
 
-    table :border => true do
-      row :color => 'red' do
-        column 'MY NAME IS REALLY LONG AND WILL WRAP AND HOPE', :width => 20, :align => 'center', :color => 'blue'
-        column 'ADDRESS', :width => 30, :padding => 5
-        column 'CITY', :width => 15
+    table border: true do
+      row color: 'red' do
+        column 'MY NAME IS REALLY LONG AND WILL WRAP AND HOPE', width: 20, align: 'center', color: 'blue'
+        column 'ADDRESS', width: 30, padding: 5
+        column 'CITY', width: 15
       end
-      row :color => 'green', :bold => true do
+      row color: 'green', bold: true do
         column 'Ceaser'
         column '1 Appian Way'
         column 'Rome'
