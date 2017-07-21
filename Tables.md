@@ -257,7 +257,8 @@ table border: true do
   end
 end
 ```
-![Screenshot](http://i.imgur.com/FnEE61W.png)
+
+![Screenshot](http://i.imgur.com/oH4FrAk.png)
 
 Notice the special placement of the text in the 2nd row.  The first 2 columns are spaned as
 indicated by the ```span: 2``` directive.  A couple of things to note about column spanning:
