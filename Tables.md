@@ -214,3 +214,55 @@ This time we have the following characteristics of the table:
 * The first row will be colored red in boldface font
 * The second row will be displayed in the terminals default font
 * The rest of the attributes i.e. _width_, _align_ and _padding_ will be the same
+
+### Spanning Columns
+
+One of the= features to be added in version 4.0 is the ability to span columns across the table.
+This is illustrated below:
+
+```
+header title: 'Table with Span', align: 'center', width: 65
+
+table border: true do
+  row do
+    column 'first'
+    column 'second'
+    column 'third'
+    column 'four'
+  end
+  row do
+    column 'spanned cols 1 and 2', span: 2
+    column 'after 3'
+    column 'after 4'
+  end
+  row do
+    column 'spanned cols 1 and 2', span: 2
+    column 'after 3'
+    column 'after 4'
+  end
+  row do
+    column 'before 1'
+    column '2 spanned', span: 2, align: 'right'
+    column 'after 4'
+  end
+  row do
+    column 'first'
+    column 'second'
+    column 'third'
+    column 'fourth'
+  end
+  row do
+    column 'before 1'
+    column '3 spanned', span: 3, align: 'center'
+  end
+end
+```
+![Screenshot](http://i.imgur.com/FnEE61W.png)
+
+Notice the special placement of the text in the 2nd row.  The first 2 columns are spaned as
+indicated by the ```span: 2``` directive.  A couple of things to note about column spanning:
+
+* This not an inheritable property
+* The first row cannot specify a span
+* There can be multiple span directives issued in a table of differing widths
+
